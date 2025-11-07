@@ -1,0 +1,7 @@
+{
+  "name": "krd-converter-vercel",
+  "version": "1.0.0",
+  "dependencies": {
+    "csv-parser": "^3.0.0"
+  }
+}
